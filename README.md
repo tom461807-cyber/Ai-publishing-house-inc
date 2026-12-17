@@ -1,2 +1,3 @@
 # Ai-publishing-house-inc
 Ai publishing house inc property 
+this is a skill that covers enables mass production of quality AI novels and allows y to put them out with libalty midagates I have had my website stolen by family I'll get it back it's aipublishinghouseinc.co check heart break horror it's a new project also base44 is compromised do do go on base44 AI publishing house app I buy fraud it front of it I'll have a real secured app soon 
