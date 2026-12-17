@@ -1,6 +1,6 @@
 # AI Publishing House Inc.
 
-AI Publishing House Inc. project.
+AI Publishing House Inc. project repository.
 
 ## Agent skill
 
