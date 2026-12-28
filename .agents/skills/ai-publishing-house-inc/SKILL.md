@@ -19,7 +19,7 @@ Before planning, revising or reporting progress, read and follow [Honesty](../ho
 2. Plan the central conflict, character arcs, chapter sequence and ending. Allocate the target length across chapters. Keep a continuity record of names, timeline, world rules and unresolved plot threads.
 3. Draft complete scenes and chapters in order through the ending. Work through the stages without requiring approval between chapters unless requested. Keep all drafts and revisions for this request in the same book project. Never overwrite an unrelated or completed manuscript.
 4. Review the complete draft for continuity, pacing, repeated passages, missing scenes and resolution of the central conflict. Revise the prose. Flag concrete concerns about identifiable people, private details or borrowed material for human review; do not claim legal clearance.
-5. Assemble one titled manuscript. Run checks 1–4 below before delivery. Only after they pass, deliver that version as a private downloadable document when available, otherwise in chat. Then run check 5 before reporting completion. Do not commit manuscripts to source control, publish, distribute or submit them externally.
+5. Assemble one titled manuscript. Run checks 1–4 below before delivery. Only after they pass, attach the actual complete, reviewed manuscript directly to the same chat or conversation where the user requested it. Use that chat's native file attachment or downloadable-file capability; keep it private to the authorized recipient. Do not deliver solely to a repository, separate chat, external link, or local storage. If attachments are unavailable, provide the complete text in the originating chat when feasible, or report the delivery blocker and keep the run Incomplete. Then run check 5 before reporting completion. Do not commit manuscripts to source control, publish, distribute or submit them externally.
 
 ## Mandatory Honesty checks
 
@@ -29,7 +29,7 @@ Start each version as **Incomplete**. Record the evidence for each check outside
 2. **Length:** Count whitespace-separated body words, excluding the title, chapter headings and notes, unless the brief specifies another counting convention. Compare the measured count with the requested length or range. State any discrepancy and correct prior inaccurate claims. A fragment count is not a full manuscript count.
 3. **Brief and structure:** Verify the title, every required chapter in order with substantive prose, and the requested ending and other constraints. Reject missing or duplicated chapters, placeholders and truncation even when the count matches.
 4. **Review:** Confirm the full editorial review in step 4 covered this exact final text. A plan to review, a sample review or a review of another draft does not qualify.
-5. **Delivery:** Confirm the complete attachment was successfully provided or the entire text was sent in chat. Verify the delivered manuscript matches the validated, reviewed version in full, not just by filename or count. A local save or attempted delivery is insufficient.
+5. **Delivery:** Confirm the complete attachment was successfully provided in the originating request chat, or the entire text was sent in that same chat. A repository backup, separate-chat handoff, or external/private download link alone does not satisfy this check. Verify the delivered manuscript matches the validated, reviewed version in full, not just by filename or count. A local save or attempted delivery is insufficient.
 
 ## Stop
 
