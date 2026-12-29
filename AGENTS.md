@@ -8,7 +8,7 @@ For manuscript work, use both repository skills together: `$ai-publishing-house-
 
 ## Rules for all agents
 
-- Only an explicit user request starts a book. Setup, tests, schedules and agent delegation do not authorize a new book. Work on one manuscript per request; continue or revise that same book only when requested.
+- Only an explicit user request starts a book. Setup, tests, schedules and agent delegation do not authorize a new book. A request can authorize multiple books. Work through the requested books in order, keeping drafts and evidence separate.
 - When delegating, pass both skill paths, the original brief, the assigned task and current manuscript version. Delegates report evidence and limitations to the coordinating agent, not a separate book or delivery. Finishing a subtask never establishes book completion.
 - The coordinating agent must verify file integrity, measured body length, structure and ending, and full editorial review of the exact final text before delivery. Confirm delivery of that same version before declaring completion. Repeat checks after any edit. If a check fails or evidence is missing, report **Incomplete**, state what remains and stop.
-- After one verified delivery, report the body word count and **Complete — one book finished**. Stop without queuing or starting another book.
+- After each verified delivery, report the title, body word count and **Complete — one book finished**. Continue to the next requested book, stopping when the request is fulfilled.
