@@ -1,5 +1,7 @@
 # AI Publishing House INC
 
+A single request can include multiple books. Each book is checked and delivered separately before work proceeds to the next requested title.
+
 ## Mandatory Honesty checks
 
 The [publishing workflow](.agents/skills/ai-publishing-house-inc/SKILL.md) follows the [Honesty skill](.agents/skills/honesty/SKILL.md) throughout each book request. Every version starts as **Incomplete**. Record evidence outside the manuscript and repeat all checks after any edit, even if the word count stays the same.

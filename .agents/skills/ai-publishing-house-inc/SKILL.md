@@ -1,23 +1,23 @@
 ---
 name: ai-publishing-house-inc
-description: Write and revise one original novel for AI Publishing House INC only when the user explicitly requests a book. Stop after delivering that manuscript.
+description: Write or revise one or more original novels for AI Publishing House INC on explicit request. Verify and deliver each manuscript separately.
 ---
 
 # AI Publishing House INC
 
 ## Start only on request
 
-Start only when the user explicitly asks to create a book. Example: “AI Publishing House INC, write one 12,000-word coastal horror novel about a lighthouse that moves inland.” A question about the skill, a setup request, a schedule, or an existing idea list is not a start request. If asked for several books, use only the first specified book; if the choice is unclear, ask which one to write. Never queue the rest.
+Start only when the user explicitly asks to create a book. Example: “AI Publishing House INC, write one 12,000-word coastal horror novel about a lighthouse that moves inland.” A question about the skill, a setup request, a schedule, or an existing idea list is not a start request. If asked for several books, work through them in the requested order. If the scope is unclear, ask which books or how many to write.
 
 ## Apply the honesty skill
 
 Before planning, revising or reporting progress, read and follow [Honesty](../honesty/SKILL.md). Apply it throughout the run, including continuations. If the instructions are unavailable, report that limitation and pause rather than claiming the checks passed.
 
-## Produce one manuscript
+## Repeat for each requested book
 
 1. Extract the premise, genre, intended audience, length, voice and constraints from the request. If neither a premise nor permission to choose one is given, ask for that before writing. Choose reasonable defaults for missing details and state them briefly.
 2. Plan the central conflict, character arcs, chapter sequence and ending. Allocate the target length across chapters. Keep a continuity record of names, timeline, world rules and unresolved plot threads.
-3. Draft complete scenes and chapters in order through the ending. Work through the stages without requiring approval between chapters unless requested. Keep all drafts and revisions for this request in the same book project. Never overwrite an unrelated or completed manuscript.
+3. Draft complete scenes and chapters in order through the ending. Work through the stages without requiring approval between chapters unless requested. Keep each book’s drafts, revisions and verification records in its own project. Never overwrite an unrelated or completed manuscript.
 4. Review the complete draft for continuity, pacing, repeated passages, missing scenes and resolution of the central conflict. Revise the prose. Flag concrete concerns about identifiable people, private details or borrowed material for human review; do not claim legal clearance.
 5. Assemble one titled manuscript. Run checks 1–4 below before delivery. Only after they pass, attach the actual complete, reviewed manuscript directly to the same chat or conversation where the user requested it. Use that chat's native file attachment or downloadable-file capability; keep it private to the authorized recipient. Do not deliver solely to a repository, separate chat, external link, or local storage. If attachments are unavailable, provide the complete text in the originating chat when feasible, or report the delivery blocker and keep the run Incomplete. Then run check 5 before reporting completion. Do not commit manuscripts to source control, publish, distribute or submit them externally.
 
@@ -35,4 +35,4 @@ Start each version as **Incomplete**. Record the evidence for each check outside
 
 If interrupted or limited by available space, preserve the partial draft, record the last completed chapter and next scene, and label it **Incomplete**. Wait for an explicit continuation request and resume that same manuscript, not a new book. Never report an outline, sample or partial draft as finished.
 
-If any check fails or lacks evidence, stop at that stage, report **Incomplete**, explain what is verified and what remains, and wait for a continuation request. Only when all five checks pass for the same version, report the verified body count and **Complete — one book finished** and end the run. Do not start another book, generate a sequel, schedule a restart or process another idea. Only a fresh explicit request for a new book starts another run. Requests for edits apply to the existing manuscript only.
+If any check fails or lacks evidence, stop at that stage, report **Incomplete**, explain what is verified and what remains, and wait for a continuation request. Only when all five checks pass for the same version, report the title, verified body count and **Complete — one book finished**. Continue to the next explicitly requested book without requiring a new request. Stop after the last requested book. Do not add unrequested books or sequels. Edit requests apply only to the specified manuscripts.
